@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "844755536042",
+    "project_id": "drmob-f4c17",
+    "storage_bucket": "drmob-f4c17.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844755536042:android:9ba81822161f00016ea8d3",
+        "android_client_info": {
+          "package_name": "com.lujainhesham.drmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoIoNPDUar8wrVt-eqHLa6Lsfy10PaLzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
